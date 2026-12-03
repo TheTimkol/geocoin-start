@@ -6,12 +6,12 @@
 - macOS 14 or later.
 - Internet access for the node to connect to the GeoCoin network.
 
-Intel Macs are not supported by this build. Download the DMG from the [latest release](https://github.com/TheTimkol/geocoin-start/releases/latest).
+Intel Macs are not supported by this build. Download the DMG from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12).
 
 ## Install
 
-1. Download `GeoCoin-Start-macos-arm64.dmg` from the [latest release](https://github.com/TheTimkol/geocoin-start/releases/latest).
-2. Verify its SHA-256 value against the [release checksum file](https://github.com/TheTimkol/geocoin-start/releases/latest/download/SHA256SUMS.txt):
+1. Download `GeoCoin-Start-macos-arm64.dmg` from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12).
+2. Verify its SHA-256 value against the [release checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt):
 
    ```bash
    shasum -a 256 GeoCoin-Start-macos-arm64.dmg
