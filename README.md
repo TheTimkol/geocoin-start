@@ -4,17 +4,20 @@ A community project with desktop GeoCoin clients for Windows 10/11 x64, Linux am
 
 ## Downloads
 
-The published [v0.3.12 release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12) includes:
+The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) includes:
 
-- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-Setup.exe) and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/SHA256SUMS.txt)
-- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/geocoin-client_0.1.3-2_amd64.deb), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-linux-x86_64-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-linux-x86_64-SHA256SUMS.txt)
-- [macOS 14+ Apple silicon DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt)
+- [GeoCoin for Android 8.0+ (ARM64 APK)](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk)
+- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
+- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
+- [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt)
+
+The published macOS 14+ build for Apple silicon is available in [v0.3.12](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12). Download the [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz), or [macOS checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt).
 
 See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
 
 ## GeoCoin for Android
 
-GeoCoin for Android is a mobile wallet with local and light wallet modes, QR payments, and CPU/GPU mining on compatible ARM64 devices. The Android package will be listed here after the next preview is published.
+GeoCoin for Android is a mobile wallet with local and light wallet modes, QR payments, and CPU/GPU mining on compatible ARM64 devices. The preview APK is available from the release link above.
 
 ## Features
 
