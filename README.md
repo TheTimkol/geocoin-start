@@ -1,20 +1,23 @@
 # GeoCoin-Start
 
-A community-made GeoCoin client for Windows 10/11 x64, Linux amd64, and Apple silicon Macs (ARM64, macOS 14+). GeoCoin-Start combines a guided Windows installer and wallet, a native Linux wallet/full-node client, and a native macOS app.
+A community project with desktop GeoCoin clients for Windows 10/11 x64, Linux amd64, and Apple silicon Macs (macOS 14+), plus **GeoCoin**, a mobile wallet with mining for Android.
 
 ## Downloads
 
-The latest release includes packages for Windows, Linux, and Apple silicon macOS:
+The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) includes:
 
-- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/latest/download/GeoCoin-Start-Setup.exe)
-- [Linux amd64 package](https://github.com/TheTimkol/geocoin-start/releases/latest/download/geocoin-client_0.1.3-1_amd64.deb)
-- [macOS Apple silicon DMG](https://github.com/TheTimkol/geocoin-start/releases/latest/download/GeoCoin-Start-macos-arm64.dmg)
-- [macOS portable archive](https://github.com/TheTimkol/geocoin-start/releases/latest/download/GeoCoin-Start-macos-arm64-portable.tar.gz)
-- [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/latest/download/SHA256SUMS.txt)
+- [GeoCoin for Android 8.0+ (ARM64 APK)](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk)
+- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
+- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
+- [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt)
 
-Run the Windows setup file and choose **Install**. An internet connection is required: the installer downloads the official GeoCoin v0.1.3 Windows package from the author's release, verifies its SHA-256 checksum, and installs it for the current Windows user. Administrator rights and a separate .NET installation are not required.
+The published macOS 14+ build for Apple silicon is available in [v0.3.12](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12). Download the [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg) or [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz). See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
 
-The Apple silicon macOS build is part of this release. It targets macOS 14+ and packages the native app in a DMG. See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
+## GeoCoin for Android
+
+Use the built-in node for a local wallet, or connect the light wallet to a desktop gateway to send and receive without storing the blockchain on the phone. The app includes QR scanning for payments and gateway setup, fee review, and transaction history. The v0.3.13 preview includes the light wallet gateway in GeoCoin-Start for Windows.
+
+Mine using the phone's CPU or a compatible GPU, through the built-in node or a remote miner RPC connection. Active mining can continue in the background. Install the APK directly on an ARM64 Android device.
 
 ## Features
 
@@ -62,7 +65,7 @@ The DMG was built and checked on an Apple M2 running macOS 15.7.2. It is ad hoc 
 - Official GeoCoin symbol: [geocoin.network](https://geocoin.network/)
 - Redistributor and GeoCoin-Start developer: [TheTimkol on Telegram](https://t.me/TheTimkol)
 
-GeoCoin-Start is an unofficial community project and is not maintained by NoemaCrypt. The Windows installer downloads the original GeoCoin v0.1.3 package unchanged and adds a guided setup. The Linux release is the native GeoCoin wallet/full-node package. The macOS app is a community build of GeoCoin with a native Apple silicon application bundle.
+GeoCoin-Start is an unofficial community project and is not maintained by NoemaCrypt. GeoCoin-Start provides desktop wallet and node packages. GeoCoin for Android bundles the native GeoCoin node and adds a mobile wallet and miner.
 
 ## Build
 
