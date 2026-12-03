@@ -6,15 +6,15 @@
 - macOS 14 or later.
 - Internet access for the node to connect to the GeoCoin network.
 
-Intel Macs are not supported by this build. Download the DMG from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12).
+Intel Macs are not supported by this build. Download the DMG from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13).
 
 ## Install
 
-1. Download `GeoCoin-Start-macos-arm64.dmg` from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12).
-2. Verify its SHA-256 value against the [release checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt):
+1. Download `GeoCoin-Start-v0.3.13-macos-arm64.dmg` from the [Apple silicon release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13).
+2. Verify its SHA-256 value against the [release checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-SHA256SUMS.txt):
 
    ```bash
-   shasum -a 256 GeoCoin-Start-macos-arm64.dmg
+   shasum -a 256 GeoCoin-Start-v0.3.13-macos-arm64.dmg
    ```
 
 3. Open the DMG in Finder and drag `GeoCoin-Start.app` to **Applications**.
@@ -39,7 +39,10 @@ This build is ad hoc signed and is not notarized by Apple. macOS may block its f
 - **Receive:** choose or create a wallet address and copy it or export its QR code.
 - **History:** use search, filters, and paging to review transactions.
 - **Node:** inspect live startup messages, synchronization, and peers. Do not expose RPC port 3033 to the public internet; P2P uses port 3030.
+- **Mining RPC:** in **Node → Mining RPC access**, choose a private address, enable miner RPC, and turn on LAN discovery. Use the same Wi-Fi network for the Mac and miner.
 - **Appearance:** choose Classic or Modern layout and light or dark theme. Glass transparency is adjustable in Modern layout.
 - **App lock:** an optional 4- or 6-digit PIN can lock the client. It does not encrypt the wallet or data directory.
+
+[GeoCoin for Android](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk) is a mobile wallet with mining. The built-in light wallet gateway is provided by GeoCoin-Start for Windows.
 
 GeoCoin-Start is an unofficial community project. See [README.md](README.md#attribution) for attribution.
