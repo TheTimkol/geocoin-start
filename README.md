@@ -4,7 +4,7 @@
 
 Desktop wallet and node for **Windows, Linux, and Apple silicon macOS**. **GeoCoin for Android** is a mobile wallet with local and light-wallet modes, QR payments, and CPU/GPU mining.
 
-[Get the latest preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) · [All releases](https://github.com/TheTimkol/geocoin-start/releases) · [macOS installation guide](MACOS-START.md)
+[Get the v0.3.13 release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) · [All releases](https://github.com/TheTimkol/geocoin-start/releases) · [macOS installation guide](MACOS-START.md)
 
 > GeoCoin-Start is an unofficial community project and is not maintained by the original GeoCoin developers.
 
@@ -17,7 +17,7 @@ Desktop wallet and node for **Windows, Linux, and Apple silicon macOS**. **GeoCo
 | **Linux · x86_64** | [Debian/Ubuntu package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.3-3_amd64.deb) · [Portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.3-3-portable.tar.gz) | Desktop node UI and live log, Android wallet gateway with QR pairing, LAN miner-RPC discovery, CPU RPC miner, and OpenCL GPU miner. The Debian package requires glibc 2.35 or newer. |
 | **macOS 14+ · Apple silicon** | [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway.dmg) · [Portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-portable.tar.gz) | Desktop wallet and node, live node and subminer logs, Android wallet gateway with QR pairing, and miner RPC access with LAN discovery. Tested on macOS 15.7.2. |
 
-This is the **v0.3.13 preview release**. Verify downloads with [SHA256SUMS.txt](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt). macOS has a separate [checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-SHA256SUMS.txt).
+The current GitHub release is **GeoCoin-Start v0.3.13**. Verify downloads with [SHA256SUMS.txt](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt). macOS has a separate [checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-SHA256SUMS.txt).
 
 ## Android wallet modes
 
@@ -57,7 +57,7 @@ On the desktop, enable miner RPC and optional LAN discovery. On Android, use **N
 
 - **The phone has limited storage:** use **Light wallet** with your own always-on desktop node. The computer keeps the growing blockchain; the phone keeps its encrypted wallet and app data.
 - **You want to mine on the phone without storing the chain there:** configure **Remote node → RPC miner**. This is independent of the light-wallet connection; set up both only if you also want light-mode balance and payment access.
-- **You want the phone itself to run a node:** use **Local wallet + local node** and allow enough free storage for the full chain. Blockchain data grows over time, so there is no fixed phone-storage requirement promised by this preview.
+- **You want the phone itself to run a node:** use **Local wallet + local node** and allow enough free storage for the full chain. Blockchain data grows over time, so storage requirements depend on chain growth and node configuration.
 - **The computer is offline:** the light wallet cannot refresh current chain data or publish a payment through that gateway. The local-node mode can work independently after its own chain is synchronized.
 
 Use Wi-Fi for initial synchronization, keep enough free disk space on the machine storing the chain, and keep a backup of the encrypted wallet file. Mining can use substantial battery and generate heat; Android runs it as a foreground service with a notification, and the system may pause work under thermal or power pressure.
@@ -74,7 +74,7 @@ Use Wi-Fi for initial synchronization, keep enough free disk space on the machin
 
 - The Windows client includes a first-run guide, light/dark themes, Russian, English, Simplified Chinese, Brazilian Portuguese, and Italian, plus optional app PIN, Windows Hello on supported systems, inactivity lock, Windows notifications, per-user startup, and a manual update check.
 - macOS offers Classic and Modern layouts, adjustable glass transparency in Modern layout, node and miner-RPC logs, and a menu-bar option to keep the node running after the window closes. Choose **Quit** to stop the client.
-- Linux includes the Qt node interface and OpenCL GPU miner in this preview. The Debian package requires glibc 2.35 or newer.
+- Linux includes the Qt node interface and OpenCL GPU miner in this release. The Debian package requires glibc 2.35 or newer.
 
 The local node stores its chain on the device running it; wallet files stay on the device where you import them. A desktop is a better place for a large, continuously growing chain than a phone when you want to use Android in light mode.
 
@@ -94,7 +94,7 @@ The Windows x64 desktop build requires the .NET 10 SDK. From the repository root
 powershell -ExecutionPolicy Bypass -File installer\GeoCoinStart\InstallerBuild.ps1
 ~~~
 
-Without a trusted Authenticode certificate, the Windows installer is unsigned and Windows may show an unknown-publisher warning. The macOS preview is ad hoc signed. See [MACOS-START.md](MACOS-START.md) for Mac installation and checksum instructions.
+Without a trusted Authenticode certificate, the Windows installer is unsigned and Windows may show an unknown-publisher warning. The macOS app is ad hoc signed. See [MACOS-START.md](MACOS-START.md) for Mac installation and checksum instructions.
 
 ## Attribution
 
