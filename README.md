@@ -10,8 +10,7 @@ The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0
 - [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
 - [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
 - [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt)
-
-The published macOS 14+ build for Apple silicon is available in [v0.3.12](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12). Download the [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz), or [macOS checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt).
+- macOS 14+ (Apple silicon) [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-SHA256SUMS.txt)
 
 See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
 
@@ -56,7 +55,7 @@ Wallet and node data stay on this computer under `%LOCALAPPDATA%`. When replacin
 
 The macOS ARM64 app provides the GeoCoin-Start wallet and node interface, Send and Receive pages with QR import/export, transaction history, live node status and log, optional 4- or 6-digit app PIN, light and dark themes, and Classic and Modern layouts. Glass transparency can be adjusted in Modern layout. Closing the window can leave the node running in the menu bar; choose **Quit** to stop the client. Wallet and chain data stay on this Mac in the current user's Application Support folder.
 
-The published v0.3.12 build includes the remote subminer and its RPC log. The app is ad hoc signed. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
+The current preview updates the tested v0.3.12 macOS build. It preserves the live node terminal and the subminer RPC log. Open **Node → Mining RPC access** to enable the miner RPC listener and LAN discovery. The app is ad hoc signed. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
 
 ## Attribution
 
