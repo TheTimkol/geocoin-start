@@ -1,84 +1,104 @@
 # GeoCoin-Start
 
-A community project with desktop GeoCoin clients for Windows 10/11 x64, Linux amd64, and Apple silicon Macs (macOS 14+), plus **GeoCoin**, a mobile wallet with mining for Android.
+### GeoCoin on desktop and mobile
 
-## Downloads
+Desktop wallet and node for **Windows, Linux, and Apple silicon macOS**. **GeoCoin for Android** is a mobile wallet with local and light-wallet modes, QR payments, and CPU/GPU mining.
 
-The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) includes:
+[Get the latest preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) · [All releases](https://github.com/TheTimkol/geocoin-start/releases) · [macOS installation guide](MACOS-START.md)
 
-- [GeoCoin for Android 8.0+ (ARM64 APK)](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk)
-- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
-- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
-- [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt)
-- macOS 14+ (Apple silicon) [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-SHA256SUMS.txt)
+> GeoCoin-Start is an unofficial community project and is not maintained by the original GeoCoin developers.
 
-See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
+## Platforms
 
-## GeoCoin for Android
+| Platform | Current package | What it offers |
+| --- | --- | --- |
+| **Android 8+ · ARM64** | [GeoCoin APK](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk) | Mobile wallet with local or light mode, send/receive QR, transaction history, and CPU/GPU mining on compatible devices. |
+| **Windows 10/11 · x64** | [Installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe) | Desktop wallet and node, CPU/GPU mining, transaction tools, Android wallet gateway, and miner RPC access for a trusted network. |
+| **Linux · x86_64** | [Debian/Ubuntu package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.3-3_amd64.deb) · [Portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.3-3-portable.tar.gz) | Desktop node UI and live log, Android wallet gateway with QR pairing, LAN miner-RPC discovery, CPU RPC miner, and OpenCL GPU miner. The Debian package requires glibc 2.35 or newer. |
+| **macOS 14+ · Apple silicon** | [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway.dmg) · [Portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-portable.tar.gz) | Desktop wallet and node, live node and subminer logs, Android wallet gateway with QR pairing, and miner RPC access with LAN discovery. Tested on macOS 15.7.2. |
 
-GeoCoin for Android is a mobile wallet with local and light wallet modes, QR payments, and CPU/GPU mining on compatible ARM64 devices. The preview APK is available from the release link above. GeoCoin-Start for Windows and macOS can host the Android light wallet gateway, with QR setup and an optional receiving address.
+This is the **v0.3.13 preview release**. Verify downloads with [SHA256SUMS.txt](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt). macOS has a separate [checksum file](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-v0.3.13-macos-arm64-wallet-gateway-SHA256SUMS.txt).
 
-## Features
+## Android wallet modes
 
-- Overview of the local node, synchronization, and wallet balance.
-- An in-client first-run guide that walks a new user through starting the node, creating or importing a wallet, making a backup, and opening mining or receive tools.
-- Russian, English, Simplified Chinese, Brazilian Portuguese, and Italian interface in both the installer and wallet, plus light and dark themes. The selections are saved on this computer.
-- Optional 4- or 6-digit app PIN, ten-minute inactivity lock, and Windows Hello unlock on supported Windows 11 systems. The lock screen keeps wallet balance, mined-block counts, hashrate, and node/network health visible. The PIN is protected with Windows DPAPI and does not replace the wallet password or encrypt wallet data.
-- Optional Windows Notification Center alerts for node connection loss, completed synchronization, new mining rewards, incoming transfers, and outgoing transfers accepted by the node. The alert types can be changed in Settings; an accepted outgoing transfer is not necessarily confirmed in a block yet.
-- A Settings page for PIN, Windows Hello, inactivity lock, notification preferences, and reopening the first-run guide.
-- Optional per-user Windows startup. Enabling it opens the client at sign-in; it does not start the node or mining.
-- A manual update check that downloads the latest GitHub release, verifies the installer SHA-256 checksum, and starts the per-user installer after the app shuts down.
-- A short ASCII-only path alias for the node and miner when a Windows profile path contains Cyrillic; wallet data stays in the current user's private `%LOCALAPPDATA%` folder.
-- A node page with live RPC health, process status, and an expandable peer list with active inbound/outbound connections and recent refusals separated from other connection failures. It also explains how to accept mainnet TCP 3030 peers without exposing RPC 3033.
-- Pause the on-screen node log while reading it and copy a sanitized diagnostic summary that excludes wallet addresses, passwords, and local paths.
-- A miner-only RPC profile for a trusted LAN/VPN and a remote GPU subminer page. The remote worker uses a public reward address and miner-role credentials, never a wallet private key or admin RPC password.
-- CPU and GPU mining controls on one page. Start either or both at once; the app shows a separate hashrate for each. GPU rewards use an existing address from the current wallet.
-- Mined-block count for the current day, current or most recent mining session, and wallet lifetime, plus mature and immature coin balances. Session and lifetime counts are retained across app restarts.
-- Transaction history with newest entries first, 15/30/50 rows per page, dates, operation type, amount, fee, confirmation state, address, and a copyable transaction ID. Mainnet transaction hashes link to the GeoCoin Explorer when the record contains a valid hash.
-- Sending GeoCoin with a network fee estimate, an image-based QR import for recipient address (and amount when present), and a confirmation screen. The node recalculates the final fee from the selected inputs.
-- Receiving GeoCoin using any existing wallet address or a newly created address, with copy and QR-code PNG export. The QR code contains the raw GeoCoin address.
-- Clear empty states on receive, history, and wallet pages when the node or wallet is unavailable, with a link back to the overview.
-- Password-protected wallet creation, full-wallet `.dat` backup export, and import from an existing GeoCoin wallet file or backup. Import asks for the wallet file's password when it is protected and keeps the source file unchanged.
-- Wallet password changes, including adding password protection to an unencrypted wallet. Startup errors now identify a likely incorrect password and offer another attempt; changing an existing password preserves old backups, so make a new backup afterward.
-- Import and export of a 64-character hexadecimal private key for one address. GeoCoin does not use a mnemonic seed phrase; use the `.dat` backup to save the whole wallet.
-- A private-key `.txt` export is unencrypted and must be kept secret.
-- A Windows uninstaller in the Start menu and Installed Apps. Wallet and node data are kept by default; removal of those data is an explicit option.
+The Android app includes a GeoCoin ARM64 node, a local wallet, a light wallet, and a CPU/GPU miner. The wallet stays on the phone in both wallet modes; the difference is where the blockchain is kept and which node supplies chain data.
 
-Mining starts only after the user confirms. Running CPU and GPU mining together can put a heavy load on the computer. GPU mining requires a supported graphics card and working CUDA, HIP, or OpenCL drivers. The app does not install graphics drivers.
+| Mode | Where the node and chain run | Best for |
+| --- | --- | --- |
+| **Local wallet + local node** | The node runs on the phone, downloads the chain from peers, and stores its data in the app's private storage. The wallet uses this node directly. | Users who want their phone to run its own node and have enough storage, network access, and battery for synchronization. |
+| **Light wallet + desktop wallet gateway** | A full, synchronized node runs on a Windows, Linux, or macOS computer. The phone keeps an encrypted wallet copy and asks that node for balances and history; it does not download the full chain. | Everyday mobile use when the chain is too large for the phone or the phone should not spend time syncing it. |
 
-GeoCoin has one node process; RPC is an interface on that process. Remote GPU mining binds RPC to a private network address and uses the miner role. The RPC connection uses plain HTTP, so use a trusted LAN or VPN only, allow private networks only in Windows Firewall, and do not forward RPC ports from the internet. The miner password is held only while GeoCoin-Start is open and is regenerated after the app closes.
+**Light mode does not put the wallet in the cloud.** Import an encrypted .dat wallet copy on the phone and unlock it there. The phone derives addresses and signs payments locally; it sends only the signed transaction to the desktop gateway. The gateway never needs the wallet file, wallet password, or private keys. The phone's local node can stay stopped in this mode. The copy on the phone is separate from the wallet file on the computer, so export a fresh copy when the wallet changes.
 
-Wallet and node data stay on this computer under `%LOCALAPPDATA%`. When replacing an existing wallet, GeoCoin-Start first creates an encrypted safety backup and preserves the original wallet file in the local backup folder.
+The connected node supplies the phone's view of balances, transaction history, fees, and confirmations. It can observe which public addresses the phone checks and which signed transactions it broadcasts. Light mode relies on that node's view of the chain; it does not independently verify consensus with SPV proofs. For best privacy and trust, connect to a node you control.
 
+### Pair the phone with your desktop node
 
-## macOS Apple silicon
+1. Start and fully synchronize GeoCoin-Start on the computer. Its node must have complete address history available for the wallet.
+2. In the computer's **Node** page, open **Light wallet on your phone**, select the computer's private network address, and enable the wallet gateway.
+3. Show the pairing QR. It contains the gateway address and temporary connection credentials; it can also include a public receiving address.
+4. On Android, open **Nodes → Remote nodes → Wallet gateway**, scan the QR, confirm the computer address and network, then open or import the encrypted wallet copy.
+5. Refresh the light wallet to load the balance and newest transactions. Keep the computer node running when you need current balance, history, or send access.
 
-The macOS ARM64 app provides the GeoCoin-Start wallet and node interface, Send and Receive pages with QR import/export, transaction history, live node status and log, optional 4- or 6-digit app PIN, light and dark themes, and Classic and Modern layouts. Glass transparency can be adjusted in Modern layout. Closing the window can leave the node running in the menu bar; choose **Quit** to stop the client. Wallet and chain data stay on this Mac in the current user's Application Support folder.
+For access away from home, connect the phone and computer through a trusted VPN. The built-in gateway uses HTTP, so do not expose its RPC port directly to the public Internet or use it on an untrusted Wi-Fi network. Treat the pairing QR like a password.
 
-The current preview updates the tested v0.3.12 macOS build. It preserves the live node terminal and the subminer RPC log. Open **Node → Light wallet on your phone** to turn on the Android wallet gateway and show a pairing QR. Open **Node → Mining RPC access** to enable the miner RPC listener and LAN discovery. The app is ad hoc signed. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
+## Mining and remote nodes
+
+Mining is a separate connection from the light-wallet gateway:
+
+- **Mine through the phone's local node:** the phone needs its own node running and synchronized. Choose CPU, GPU, or both. GPU mining requires a compatible device with OpenGL ES 3.1 or newer.
+- **Mine through a remote miner node:** the desktop node supplies mining work and accepts submitted results, while the phone performs the CPU/GPU hashing. The phone does not need to download the full chain for this mining connection. Set a public reward address and use the dedicated miner username and password.
+- **Wallet gateway:** provides the light wallet with chain data and accepts signed payments. It is not a mining service.
+- **Miner RPC:** serves mining work only. It does not grant wallet access and must not use a wallet private key or administrator RPC password.
+
+On the desktop, enable miner RPC and optional LAN discovery. On Android, use **Nodes → Remote nodes → RPC miner → Find nodes in Wi-Fi**, confirm the address shown on the computer, enter the miner credentials and reward address, then select **Remote node** on the Mining page. The phone and computer need to be on the same trusted network for automatic discovery; a VPN or manual endpoint can be used when they are on different networks.
+
+## Which setup should I use?
+
+- **The phone has limited storage:** use **Light wallet** with your own always-on desktop node. The computer keeps the growing blockchain; the phone keeps its encrypted wallet and app data.
+- **You want to mine on the phone without storing the chain there:** configure **Remote node → RPC miner**. This is independent of the light-wallet connection; set up both only if you also want light-mode balance and payment access.
+- **You want the phone itself to run a node:** use **Local wallet + local node** and allow enough free storage for the full chain. Blockchain data grows over time, so there is no fixed phone-storage requirement promised by this preview.
+- **The computer is offline:** the light wallet cannot refresh current chain data or publish a payment through that gateway. The local-node mode can work independently after its own chain is synchronized.
+
+Use Wi-Fi for initial synchronization, keep enough free disk space on the machine storing the chain, and keep a backup of the encrypted wallet file. Mining can use substantial battery and generate heat; Android runs it as a foreground service with a notification, and the system may pause work under thermal or power pressure.
+
+## Wallet, node, and app features
+
+- Send GeoCoin with a fee estimate and confirmation screen; import a recipient from a QR image or scan one with the camera. Receive to an existing or new address and display, copy, or export its QR.
+- View transaction history newest first, with amount, fee, status, address, transaction ID, and page sizes of 15, 30, or 50 entries. Mainnet transaction IDs can open in the GeoCoin Explorer.
+- Create or restore encrypted wallet files, back up a .dat file, change its password, and import/export a 64-character hexadecimal private key for one address. A .dat backup is the way to preserve the whole wallet.
+- View node synchronization and peers, inspect a live node log, and review mining rate and block-reward statistics. Desktop clients also expose miner RPC controls and the Android wallet gateway where listed above.
+- Android supports Russian and English, light and dark themes, classic tabs or a slide-out menu, app lock, selectable notifications, and background mining through an Android foreground service.
+
+### Desktop-specific tools
+
+- The Windows client includes a first-run guide, light/dark themes, Russian, English, Simplified Chinese, Brazilian Portuguese, and Italian, plus optional app PIN, Windows Hello on supported systems, inactivity lock, Windows notifications, per-user startup, and a manual update check.
+- macOS offers Classic and Modern layouts, adjustable glass transparency in Modern layout, node and miner-RPC logs, and a menu-bar option to keep the node running after the window closes. Choose **Quit** to stop the client.
+- Linux includes the Qt node interface and OpenCL GPU miner in this preview. The Debian package requires glibc 2.35 or newer.
+
+The local node stores its chain on the device running it; wallet files stay on the device where you import them. A desktop is a better place for a large, continuously growing chain than a phone when you want to use Android in light mode.
+
+The test network is isolated from mainnet and has separate chain data and wallet state. Test-network balances are not mainnet funds.
+
+## Network and wallet safety
+
+GeoCoin uses peer-to-peer node connections to synchronize the blockchain. RPC is a separate application interface for wallet-gateway or miner clients; it is not the peer network. Keep RPC access on the computer itself, a trusted LAN, or a VPN. Never forward an RPC port to the public Internet. Use the separate wallet-gateway and miner credentials for their intended roles.
+
+The application is an unofficial community redistribution of [GeoCoin](https://github.com/NoemaCrypt/GeoCoin). The Android app bundles the native GeoCoin node and adds a mobile wallet and miner.
+
+## Build
+
+The Windows x64 desktop build requires the .NET 10 SDK. From the repository root, run:
+
+~~~powershell
+powershell -ExecutionPolicy Bypass -File installer\GeoCoinStart\InstallerBuild.ps1
+~~~
+
+Without a trusted Authenticode certificate, the Windows installer is unsigned and Windows may show an unknown-publisher warning. The macOS preview is ad hoc signed. See [MACOS-START.md](MACOS-START.md) for Mac installation and checksum instructions.
 
 ## Attribution
 
 - Original project and developer: [NoemaCrypt / GeoCoin](https://github.com/NoemaCrypt/GeoCoin)
 - Official GeoCoin v0.1.3 release: [release page](https://github.com/NoemaCrypt/GeoCoin/releases/tag/v0.1.3)
-- Official GeoCoin symbol: [geocoin.network](https://geocoin.network/)
-- Redistributor and GeoCoin-Start developer: [TheTimkol on Telegram](https://t.me/TheTimkol)
-
-GeoCoin-Start is an unofficial community project and is not maintained by NoemaCrypt. GeoCoin-Start provides desktop wallet and node packages. GeoCoin for Android bundles the native GeoCoin node and adds a mobile wallet and miner.
-
-## Build
-
-The Windows x64 build requires the .NET 10 SDK. From the repository root, run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File installer\GeoCoinStart\InstallerBuild.ps1
-```
-
-To sign the setup executable, install a trusted code-signing certificate with its private key in the current Windows user's `Personal` certificate store, then set its thumbprint before running the build:
-
-```powershell
-$env:GEOCOIN_SIGNING_CERT_THUMBPRINT = "YOUR_CERTIFICATE_THUMBPRINT"
-powershell -ExecutionPolicy Bypass -File installer\GeoCoinStart\InstallerBuild.ps1
-```
-
-The build verifies the certificate chain and signature. Without a trusted code-signing certificate, the installer remains unsigned and Windows may show an unknown-publisher warning. The certificate subject is the Authenticode publisher; the application attribution remains TheTimkol as redistributor.
+- GeoCoin symbol: [geocoin.network](https://geocoin.network/)
+- Community redistributor and GeoCoin-Start developer: [TheTimkol](https://t.me/TheTimkol)
