@@ -4,21 +4,17 @@ A community project with desktop GeoCoin clients for Windows 10/11 x64, Linux am
 
 ## Downloads
 
-The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.13) includes:
+The published [v0.3.12 release](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12) includes:
 
-- [GeoCoin for Android 8.0+ (ARM64 APK)](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk)
-- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
-- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
-- [macOS 14+ Apple silicon DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64.dmg) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64-portable.tar.gz)
-- SHA-256 checksums for [Android, Windows and Linux](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt) and [macOS](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64-SHA256SUMS.txt)
+- [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-Setup.exe) and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/SHA256SUMS.txt)
+- [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/geocoin-client_0.1.3-2_amd64.deb), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-linux-x86_64-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-linux-x86_64-SHA256SUMS.txt)
+- [macOS 14+ Apple silicon DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg), [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz), and [checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-SHA256SUMS.txt)
 
 See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
 
 ## GeoCoin for Android
 
-Use the built-in node for a local wallet, or connect the light wallet to a desktop gateway to send and receive without storing the blockchain on the phone. The app includes QR scanning for payments and gateway setup, fee review, and transaction history. The v0.3.13 preview includes the light wallet gateway in GeoCoin-Start for Windows.
-
-Mine using the phone's CPU or a compatible GPU, through the built-in node or a remote miner RPC connection. Active mining can continue in the background. Install the APK directly on an ARM64 Android device.
+GeoCoin for Android is a mobile wallet with local and light wallet modes, QR payments, and CPU/GPU mining on compatible ARM64 devices. The Android package will be listed here after the next preview is published.
 
 ## Features
 
@@ -57,7 +53,7 @@ Wallet and node data stay on this computer under `%LOCALAPPDATA%`. When replacin
 
 The macOS ARM64 app provides the GeoCoin-Start wallet and node interface, Send and Receive pages with QR import/export, transaction history, live node status and log, optional 4- or 6-digit app PIN, light and dark themes, and Classic and Modern layouts. Glass transparency can be adjusted in Modern layout. Closing the window can leave the node running in the menu bar; choose **Quit** to stop the client. Wallet and chain data stay on this Mac in the current user's Application Support folder.
 
-GeoCoin-Start 0.1.4 for macOS includes the CPU RPC miner and a GPU miner with Metal and OpenCL. Enable miner RPC and LAN discovery from **Settings → Mining RPC access**. The DMG was built and checked on Apple silicon running macOS 15.7.2. The app is ad hoc signed and has no Apple notarization. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
+The published v0.3.12 build includes the remote subminer and its RPC log. The app is ad hoc signed. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
 
 ## Attribution
 
