@@ -9,9 +9,10 @@ The [v0.3.13 preview](https://github.com/TheTimkol/geocoin-start/releases/tag/v0
 - [GeoCoin for Android 8.0+ (ARM64 APK)](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-0.7.4-arm64.apk)
 - [Windows 10/11 x64 installer](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-Setup.exe)
 - [Linux amd64 Debian package](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/geocoin-client_0.1.4-1_amd64.deb) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-linux-x86_64-0.1.4-portable.tar.gz)
-- [SHA-256 checksums](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt)
+- [macOS 14+ Apple silicon DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64.dmg) and [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64-portable.tar.gz)
+- SHA-256 checksums for [Android, Windows and Linux](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/SHA256SUMS.txt) and [macOS](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.13/GeoCoin-Start-macos-arm64-SHA256SUMS.txt)
 
-The published macOS 14+ build for Apple silicon is available in [v0.3.12](https://github.com/TheTimkol/geocoin-start/releases/tag/v0.3.12). Download the [DMG](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64.dmg) or [portable archive](https://github.com/TheTimkol/geocoin-start/releases/download/v0.3.12/GeoCoin-Start-macos-arm64-portable.tar.gz). See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
+See [MACOS-START.md](MACOS-START.md) for installation and first-run steps.
 
 ## GeoCoin for Android
 
@@ -56,7 +57,7 @@ Wallet and node data stay on this computer under `%LOCALAPPDATA%`. When replacin
 
 The macOS ARM64 app provides the GeoCoin-Start wallet and node interface, Send and Receive pages with QR import/export, transaction history, live node status and log, optional 4- or 6-digit app PIN, light and dark themes, and Classic and Modern layouts. Glass transparency can be adjusted in Modern layout. Closing the window can leave the node running in the menu bar; choose **Quit** to stop the client. Wallet and chain data stay on this Mac in the current user's Application Support folder.
 
-The DMG was built and checked on an Apple M2 running macOS 15.7.2. It is ad hoc signed and not notarized by Apple. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
+GeoCoin-Start 0.1.4 for macOS includes the CPU RPC miner and a GPU miner with Metal and OpenCL. Enable miner RPC and LAN discovery from **Settings → Mining RPC access**. The DMG was built and checked on Apple silicon running macOS 15.7.2. The app is ad hoc signed and has no Apple notarization. See [the macOS guide](MACOS-START.md) for checksum verification and installation steps.
 
 ## Attribution
 
